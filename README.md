@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Engage3 provides software that helps retailers and manufacturers manage their Price Image by delivering competitive pricing data, market intelligence, and AI‑driven analytics. Its platform combines in‑store audits, web‑scraping, and point‑of‑sale data to create an integrated view of pricing, assortment, and promotions for optimizing revenue and shopper loyalty.
+Engage3 provides a data-driven pricing intelligence platform for retailers and brands, delivering real‑time competitive price monitoring, price‑image optimization, and market insights across multiple channels. Their solutions combine AI‑powered analytics with a hyperlocal API marketplace, helping clients increase revenue, improve pricing strategies, and stay ahead of market trends.
 
-**Areas:** Price Image Management · Competitive Pricing · Retail Analytics · Market Intelligence · Digital Commerce Intelligence · Product Linking
+**Areas:** Company · Retail · Pricing · AI · Market-Intelligence
 
 ## Engage3 on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Engage3 is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [Engage3 API](https://apis.io/apis/engage3/engage3-api/) — Engage3 provides a marketing platform; API reference not publicly documented.
+- [Engage3 API](https://apis.io/apis/engage3/engage3-api/) — Engage3 provides a data‑driven pricing intelligence platform with a developer portal but no publicly available machine‑readable API contract.
 
 ### Published properties
 
@@ -98,7 +98,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.4** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 10.3** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
@@ -140,7 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/engage3/](https://apis.io/providers/engage3/).
 
